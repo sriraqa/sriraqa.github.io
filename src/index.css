@@ -33,8 +33,8 @@ code {
     transition-duration: 0.01ms !important;
   }
 
-  .button:hover,
-  .small-button:hover {
-    transform: none;
+  .button,
+  .small-button {
+    transform: none !important;
   }
 }

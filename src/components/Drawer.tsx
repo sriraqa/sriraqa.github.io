@@ -27,7 +27,7 @@ export default function Drawer({ handleDrawerToggle }: Props) {
         animate={{ x: 0 }}
         exit={{ x: 300 }}
         transition={{
-          x: { type: "spring", bounce: 0, duration: 0.7 },
+          x: { type: "spring", bounce: 0.25, duration: 0.7 },
         }}
         className="flex flex-col space-y-8 items-end"
       >

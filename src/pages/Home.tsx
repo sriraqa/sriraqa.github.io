@@ -1,8 +1,13 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
+import { motion } from "framer-motion";
 
+import { bounce, lift } from "../bounce";
 import Button from "../components/Button";
+import HoverIconWord from "../components/HoverIconWord";
 
+import designsIcon from "../assets/designs-icon.png";
+import buildsIcon from "../assets/builds-icon.png";
 import sparkles from "../assets/sparkles.png";
 import illustration from "../assets/illustration.png";
 import illustrationActive from "../assets/illustration-active.png";
@@ -12,6 +17,8 @@ import interac from "../assets/interac.png";
 import newsbear from "../assets/newsbear.png";
 import art from "../assets/art.png";
 import { FaGithub, FaLinkedinIn, FaPaperPlane } from "react-icons/fa6";
+
+const illustrationLift = lift(12);
 
 export default function Home() {
   const [clicked, setClicked] = useState<boolean>(false);
@@ -43,10 +50,13 @@ export default function Home() {
           </div>
           <div className="flex flex-col space-y-8">
             <p className="text-[24px]">
-              I'm a systems design engineering student who <a>designs</a> and{" "}
-              <a>builds</a> interfaces that make tech more usable and
-              accessible. I most recently worked at StackAdapt as a software
-              engineer intern.
+              I'm a systems design engineering student who{" "}
+              <HoverIconWord icon={designsIcon}>designs</HoverIconWord> and{" "}
+              <HoverIconWord icon={buildsIcon} tilt={0}>
+                builds
+              </HoverIconWord>{" "}
+              interfaces that make tech more usable and accessible. I most
+              recently worked at StackAdapt as a software engineer intern.
             </p>
           </div>
           <div
@@ -89,22 +99,21 @@ export default function Home() {
             </span>
           </div>
         </div>
-        <div className="mt-4 mb-10 bg-illustration-bg max-h-[200px] max-w-[220px] min-h-[200px] min-w-[220px] cursor-pointer">
-          {clicked ? (
-            <img
-              className="button max-h-[200px] max-w-[220px] min-h-[200px] min-w-[220px]"
-              src={illustrationActive}
-              alt="Website Illustration"
-            />
-          ) : (
-            <img
-              onClick={() => setClicked(true)}
-              className="button max-h-[200px] max-w-[220px] min-h-[200px] min-w-[220px]"
-              src={illustration}
-              alt="Website Illustration"
-            />
-          )}
-        </div>
+        <motion.div
+          initial="rest"
+          animate="rest"
+          whileHover="hover"
+          className="mt-4 mb-10 bg-illustration-bg max-h-[200px] max-w-[220px] min-h-[200px] min-w-[220px] cursor-pointer"
+        >
+          <motion.img
+            variants={illustrationLift}
+            transition={bounce}
+            onClick={() => setClicked(true)}
+            className="button max-h-[200px] max-w-[220px] min-h-[200px] min-w-[220px]"
+            src={clicked ? illustrationActive : illustration}
+            alt="Website Illustration"
+          />
+        </motion.div>
       </div>
 
       {/* Projects */}
