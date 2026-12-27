@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
 
 import { Outlet, useLocation } from "react-router-dom";
+import { MotionConfig } from "framer-motion";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import Cursor from "../components/Cursor";
@@ -20,14 +21,16 @@ const Layout = () => {
   }, [location]);
 
   return (
-    <div className="App">
-      <Cursor />
-      <Navbar />
-      <div className="body" ref={bodyRef}>
-        <Outlet />
-        <Footer />
+    <MotionConfig reducedMotion="user">
+      <div className="App">
+        <Cursor />
+        <Navbar />
+        <div className="body" ref={bodyRef}>
+          <Outlet />
+          <Footer />
+        </div>
       </div>
-    </div>
+    </MotionConfig>
   );
 };
 

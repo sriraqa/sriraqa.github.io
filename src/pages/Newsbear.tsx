@@ -50,7 +50,7 @@ export default function Newsbear() {
             </div>
           </div>
         </div>
-        <img src={headerImage} className="max-h-[400px] object-contain hidden md:block"/>
+        <img src={headerImage} alt="Hand-drawn phone showing the Navcare schedule" className="max-h-[400px] object-contain hidden md:block"/>
       </div>
 
       <div className="pb-20 max-w-[800px] flex flex-col space-y-12">
@@ -65,7 +65,7 @@ export default function Newsbear() {
               to provide healthcare for the elderly and disabled. Despite being an important backbone for the healthcare system, PSWs are given unrealistic shifts and 
               are lacking representation in healthcare.
             </p>
-            <img src={news} width="100%"/>
+            <img src={news} alt="News headlines about healthcare staffing and personal support workers in Ontario" width="100%"/>
             <p className="text-[16px]">
               Based on these findings, a problem statement was created that condensed these issues into a user-centered question:
             </p>
@@ -117,8 +117,8 @@ export default function Newsbear() {
                 Aimed towards PSWs that are travelling and planning their schedule while working.
               </p>
               <div className="flex flex-row justify-center space-x-8 py-4">
-                <img src={mobile1} width="30%"/>
-                <img src={mobile2} width="30%"/>
+                <img src={mobile1} alt="Navcare mobile schedule screen" width="30%"/>
+                <img src={mobile2} alt="Navcare mobile map screen" width="30%"/>
               </div>
             </div>
 
@@ -129,7 +129,7 @@ export default function Newsbear() {
               <p className="text-[16px]">
                 Aimed towards PSWs that are travelling and planning their schedule while working.
               </p>
-              <img className="w-full py-4" src={desktop}/>
+              <img className="w-full py-4" src={desktop} alt="Navcare desktop schedule and map"/>
             </div>
           </div>
         </div>
@@ -146,7 +146,7 @@ export default function Newsbear() {
             </p>
 
             <div className="flex flex-row justify-center space-x-8 py-4">
-              <img className="w-[20%] object-contain" src={require("../assets/navcare/navcare_mapref.JPG")}/>
+              <img className="w-[20%] object-contain" src={require("../assets/navcare/navcare_mapref.JPG")} alt="Google Maps screen used as a map reference"/>
               <div className="w-full flex flex-col space-y-2">
                 <p className="text-[16px] font-medium">
                   Map reference:
@@ -157,7 +157,7 @@ export default function Newsbear() {
                   <li>GPS and route mapping functions</li>
                 </ol>
               </div>
-              <img className="w-[20%] object-contain" src={require("../assets/navcare/navcare_scheduleref.JPG")}/>
+              <img className="w-[20%] object-contain" src={require("../assets/navcare/navcare_scheduleref.JPG")} alt="Disney Genie screen used as a schedule reference"/>
               <div className="w-full flex flex-col space-y-2">
                 <p className="text-[16px] font-medium">
                   Schedule reference:
@@ -175,7 +175,7 @@ export default function Newsbear() {
               Two Figma wireframes were also created and presented to the team members to show the potential functionality of each design:
               </p>
               <div className="flex flex-row justify-center space-x-8 py-4">
-              <img className="w-[20%] object-contain" src={versionA}/>
+              <img className="w-[20%] object-contain" src={versionA} alt="Wireframe version A with a full-screen map and a patient info card"/>
               <div className="w-full flex flex-col space-y-2">
                 <div className="w-full flex flex-col space-y-0">
                   <p className="text-[16px] font-medium">
@@ -191,7 +191,7 @@ export default function Newsbear() {
                   <li>GPS and route mapping functions</li>
                 </ol>
               </div>
-              <img className="w-[20%] object-contain" src={versionB}/>
+              <img className="w-[20%] object-contain" src={versionB} alt="Wireframe version B with schedule and map tabs above a patient info card"/>
               <div className="w-full flex flex-col space-y-2">
                 <div className="w-full flex flex-col space-y-0">
                   <p className="text-[16px] font-medium">

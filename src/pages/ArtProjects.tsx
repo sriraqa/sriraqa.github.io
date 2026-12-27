@@ -32,43 +32,43 @@ export default function ArtProjects() {
             </p>
           </a>
         </div>
-        <img src={headerImage} className="w-[40%] max-w-[320px] aspect-auto hidden md:block"/>
+        <img src={headerImage} alt="" className="w-[40%] max-w-[320px] aspect-auto hidden md:block"/>
       </div>
 
       <div className="gallery-row pb-20">
         <div className="gallery-column">
             <div className="gallery-container">
-                <img src={require("../assets/art/iu_painting.JPG")} className="gallery-img w-full"/>
+                <img src={require("../assets/art/iu_painting.JPG")} alt="Woman with long hair sitting in a ruffled pink gown" className="gallery-img w-full"/>
                 <div className="middle-gallery-text">
                   January 2023 - Acrylic
                 </div>
             </div>
             <div className="gallery-container">
-                <img src={require("../assets/art/taesan.JPG")} className="gallery-img w-full"/>
+                <img src={require("../assets/art/taesan.JPG")} alt="Portrait of a person in a pink hoodie holding their fingers to their cheeks" className="gallery-img w-full"/>
                 <div className="middle-gallery-text">
                   September 2023 - Adobe Fresco
                 </div>
             </div>
             <div className="gallery-container">
-                <img src={require("../assets/art/kewl2.png")} className="gallery-img w-full"/>
+                <img src={require("../assets/art/kewl2.png")} alt="Person with long dark hair wearing a navy beanie" className="gallery-img w-full"/>
                 <div className="middle-gallery-text">
                   December 2020 - Photoshop
                 </div>
             </div>
             <div className="gallery-container">
-                <img src={require("../assets/art/scratch and ink.jpg")} className="gallery-img w-full"/>
+                <img src={require("../assets/art/scratch and ink.jpg")} alt="Black and white faces blending into a landscape under a moon" className="gallery-img w-full"/>
                 <div className="middle-gallery-text">
                   December 2020 - Scratch and Ink
                 </div>
             </div>
             <div className="gallery-container">
-                <img src={require("../assets/art/pewds.png")} className="gallery-img w-full"/>
+                <img src={require("../assets/art/pewds.png")} alt="Profile of a person in headphones with a red wavy pattern over their face" className="gallery-img w-full"/>
                 <div className="middle-gallery-text">
                   January 2021 - Photoshop
                 </div>
             </div>
             <div className="gallery-container">
-                <img src={require("../assets/art/firecrackers.png")} className="gallery-img w-full"/>
+                <img src={require("../assets/art/firecrackers.png")} alt="Two hands holding lit sparklers at sunset" className="gallery-img w-full"/>
                 <div className="middle-gallery-text">
                   August 2020 - Photoshop
                 </div>
@@ -76,37 +76,37 @@ export default function ArtProjects() {
         </div>    
         <div className="gallery-column">
             <div className="gallery-container">
-                <img src={require("../assets/art/hand holding rose.png")} className="gallery-img w-full"/>
+                <img src={require("../assets/art/hand holding rose.png")} alt="Hand holding a white rose against a blue sky" className="gallery-img w-full"/>
                 <div className="middle-gallery-text">
                   August 2020 - Photoshop
                 </div>
             </div>
             <div className="gallery-container">
-                <img src={require("../assets/art/somePose.JPG")} className="gallery-img w-full;"/>
+                <img src={require("../assets/art/somePose.JPG")} alt="Person in a loose T-shirt with their arms crossed at the wrists" className="gallery-img w-full;"/>
                 <div className="middle-gallery-text">
                   August 2022 - Acrylic
                 </div>
             </div>
             <div className="gallery-container">
-                <img src={require("../assets/art/coca cola.png")} className="gallery-img w-full"/>
+                <img src={require("../assets/art/coca cola.png")} alt="Hand pouring cola from a glass Coca-Cola bottle" className="gallery-img w-full"/>
                 <div className="middle-gallery-text">
                   August 2020 - Photoshop
                 </div>
             </div>
             <div className="gallery-container">
-                <img src={require("../assets/art/birbs.png")} className="gallery-img w-full"/>
+                <img src={require("../assets/art/birbs.png")} alt="Two pastel birds cuddling on a branch" className="gallery-img w-full"/>
                 <div className="middle-gallery-text">
                   August 2020 - Photoshop
                 </div>
             </div>
             <div className="gallery-container">
-                <img src={require("../assets/art/girl in fantasy world.JPG")} className="gallery-img w-full"/>
+                <img src={require("../assets/art/girl in fantasy world.JPG")} alt="Girl sitting by a lake looking at tall rock towers" className="gallery-img w-full"/>
                 <div className="middle-gallery-text">
                   May 2021 - Pencil Crayon
                 </div>
             </div>
             <div className="gallery-container">
-                <img src={require("../assets/art/mob.JPG")} className="gallery-img w-full"/>
+                <img src={require("../assets/art/mob.JPG")} alt="Smiling character in tears holding a sunflower" className="gallery-img w-full"/>
                 <div className="middle-gallery-text">
                   February 2021 - Acrylic Paint
                 </div>
@@ -114,31 +114,31 @@ export default function ArtProjects() {
         </div>
         <div className="gallery-column">
             <div className="gallery-container">
-                <img src={require("../assets/art/jisung_painting.JPG")} className="gallery-img w-full"/>
+                <img src={require("../assets/art/jisung_painting.JPG")} alt="Person in a colourful shirt holding a green pinwheel" className="gallery-img w-full"/>
                 <div className="middle-gallery-text">
                   April 2023 - Acrylic
                 </div>
             </div>
             <div className="gallery-container">
-                <img src={require("../assets/art/sneakers.JPG")} className="gallery-img w-full"/>
+                <img src={require("../assets/art/sneakers.JPG")} alt="Pastel sneakers worn with cuffed jeans" className="gallery-img w-full"/>
                 <div className="middle-gallery-text">
                   August 2023 - Acrylic
                 </div>
             </div>
             <div className="gallery-container">
-                <img src={require("../assets/art/hand reaching down.png")} className="gallery-img w-full"/>
+                <img src={require("../assets/art/hand reaching down.png")} alt="Arm with a rolled-up sleeve reaching down" className="gallery-img w-full"/>
                 <div className="middle-gallery-text">
                   July 2021 - Photoshop
                 </div>
             </div>
             <div className="gallery-container">
-                <img src={require("../assets/art/pastel_cup.JPG")} className="gallery-img w-full"/>
+                <img src={require("../assets/art/pastel_cup.JPG")} alt="Steaming coffee in a pastel cup" className="gallery-img w-full"/>
                 <div className="middle-gallery-text">
                   May 2022 - Acrylic
                 </div>
             </div>
             <div className="gallery-container">
-                <img src={require("../assets/art/chill_frog.JPG")} className="gallery-img w-full"/>
+                <img src={require("../assets/art/chill_frog.JPG")} alt="Purple desk setup with small green frogs" className="gallery-img w-full"/>
                 <div className="middle-gallery-text">
                   May 2022 - Acrylic
                 </div>

@@ -16,12 +16,12 @@ export default function About() {
         <img
           className="max-h-[450px] w-full object-cover mb-8 min-[980px]:mb-0"
           src={aboutPhoto}
-          alt="Photo at a Fountain"
+          alt="Sarah sitting beside a fountain"
         />
       </div>
       <div className="w-full min-[980px]:w-3/5 flex flex-col space-y-6">
         <div className="flex flex-row space-x-2 items-center ">
-          <img className="h-[28px]" src={sparkles} />
+          <img className="h-[28px]" src={sparkles} alt="" />
           <h2 className="text-[28px] sm:text-[32px] font-medium">About me</h2>
         </div>
         <div className="flex flex-col space-y-4 text-md">
@@ -38,11 +38,11 @@ export default function About() {
             delightful and accessible experiences.
           </p>
           <p>
-            I am currently working at{" "}
+            I most recently worked at{" "}
             <a href="https://www.stackadapt.com/platform" target="_blank">
               StackAdapt
             </a>{" "}
-            as a full stack developer. I previously worked at{" "}
+            as a software engineer intern. Before that, I worked at{" "}
             <a href="https://www.magi.inc/" target="_blank">
               Magi Inc.
             </a>{" "}

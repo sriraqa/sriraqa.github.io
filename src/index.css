@@ -17,3 +17,24 @@ code {
     cursor: none !important;
   }
 }
+
+:focus-visible {
+  outline: 3px solid #117E6C;
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .button:hover,
+  .small-button:hover {
+    transform: none;
+  }
+}

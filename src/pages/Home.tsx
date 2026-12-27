@@ -36,21 +36,17 @@ export default function Home() {
       <div className="md:h-[90vh] items-center pb-20 flex flex-col-reverse min-[833px]:flex-row md:space-x-8 mx-auto">
         <div className="flex flex-col space-y-2 max-w-[560px]">
           <div className="flex flex-row sm:space-x-2 items-center ">
-            <img
-              className="h-[32px] hidden sm:block"
-              src={sparkles}
-              alt="Sparkles"
-            />
+            <img className="h-[32px] hidden sm:block" src={sparkles} alt="" />
             <h1 className="text-[32px] sm:text-[36px] font-medium">
               Hi there, I'm Sarah
             </h1>
           </div>
           <div className="flex flex-col space-y-8">
             <p className="text-[24px]">
-              I'm a systems design engineering student with the goal of
-              intersecting <a>design</a> and <a>development</a> to make tech
-              more usable and accessible. I current work at StackAdapt as a
-              software engineer intern.
+              I'm a systems design engineering student who <a>designs</a> and{" "}
+              <a>builds</a> interfaces that make tech more usable and
+              accessible. I most recently worked at StackAdapt as a software
+              engineer intern.
             </p>
           </div>
           <div
@@ -183,12 +179,10 @@ export default function Home() {
                   </svg>
                 </div>
                 <h6 className="text-[16px]">
-                  Case study of my product design experience on the Interac
-                  Verified team!
+                  Case study of the motion, visual design, and design system
+                  creation of the Magi Inc. website.
                 </h6>
-                <p className="text-primary text-[16px]">
-                  View case study overview→
-                </p>
+                <p className="text-primary text-[16px]">View case study→</p>
               </div>
               <div className="w-2/5 hidden sm:block">
                 <img src={interac} alt="Interac Projects" />

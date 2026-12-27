@@ -1,5 +1,10 @@
 import { useEffect, useState } from "react";
-import { motion, useMotionValue, useSpring } from "framer-motion";
+import {
+  motion,
+  useMotionValue,
+  useReducedMotion,
+  useSpring,
+} from "framer-motion";
 import cursorDefault from "../assets/cursor.png";
 import cursorClicked from "../assets/cursor-clicked.png";
 
@@ -7,6 +12,7 @@ export default function CustomCursor() {
   const [isClicked, setIsClicked] = useState(false);
   const [isVisible, setIsVisible] = useState(false);
   const [isFinePointer, setIsFinePointer] = useState(false);
+  const reduceMotion = useReducedMotion();
 
   // Raw mouse position
   const cursorX = useMotionValue(-100);
@@ -70,8 +76,8 @@ export default function CustomCursor() {
       draggable={false}
       className="pointer-events-none fixed top-0 left-0 z-[9999] select-none"
       style={{
-        x: smoothX,
-        y: smoothY,
+        x: reduceMotion ? cursorX : smoothX,
+        y: reduceMotion ? cursorY : smoothY,
         translateX: "-50%",
         translateY: "-10%",
         width: "44px",

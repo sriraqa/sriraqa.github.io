@@ -25,7 +25,7 @@ export default function Interac() {
             </div>
           </div>
         </div>
-        <img src={headerImage} className="max-w-[400px] object-contain hidden md:block"/>
+        <img src={headerImage} alt="Interac sign-in page on a laptop and phone" className="max-w-[400px] object-contain hidden md:block"/>
       </div>
 
       <div className="pb-20 max-w-[800px] flex flex-col space-y-12">
@@ -48,14 +48,14 @@ export default function Interac() {
               This service is often used by Canadians as an option to sign into the Canada Revenue Agency (CRA) without needing to create a CRA account. These are the landing 
               screens that user would have seen as of November 2023:
             </p>
-            <img src={oldDesign} width="100%"/>
+            <img src={oldDesign} alt="Original sign-in design, November 2023" width="100%"/>
             <p className="text-[16px]">
               The goal of this project was to improve the current design to become more user-friendly. I worked with a senior UX designer to gain supporting feedback on my designs. I was also directed by a product manager for timelines and additional feedback.
             </p>
             <p className="text-[16px]">
               Based on findings from user research, I created the final design:
             </p>
-            <img src={newDesign} width="100%"/>
+            <img src={newDesign} alt="Final sign-in design" width="100%"/>
             <p className="text-[16px]">
               Overall, I was able to learn a lot about different areas of design that had never been exposed to or conducted on my own. Through collaboration on the designs with a 
               more experienced designer and product manager, I was able to make design decisions based on what I had learned theoretically in courses that also aligned with constraints that were specific to this task and company. The 
