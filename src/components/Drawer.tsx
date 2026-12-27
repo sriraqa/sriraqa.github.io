@@ -56,7 +56,13 @@ export default function Drawer({ handleDrawerToggle }: Props) {
             <p>About</p>
           )}
         </NavLink>
-        <a className="menu-item" onClick={() => handleDrawerToggle()} href="">
+        <a
+          className="menu-item"
+          onClick={() => handleDrawerToggle()}
+          href="https://drive.google.com/file/d/1wnrT_kSmfDJye9maJ7mnKhbwSpmS2wvv/view?usp=sharing"
+          target="_blank"
+          rel="noreferrer"
+        >
           Resume
         </a>
       </motion.div>
