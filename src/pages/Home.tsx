@@ -31,9 +31,7 @@ export default function Home() {
   }, [clicked]);
 
   return (
-    <div
-      className="flex flex-col pb-20 w-full min-[930px]:px-28 sm:px-16 items-center"
-    >
+    <div className="flex flex-col pb-20 w-full min-[930px]:px-28 sm:px-16 items-center">
       {/* Header */}
       <div className="md:h-[90vh] items-center pb-20 flex flex-col-reverse min-[833px]:flex-row md:space-x-8 mx-auto">
         <div className="flex flex-col space-y-2 max-w-[560px]">
@@ -156,7 +154,7 @@ export default function Home() {
             </div>
           </div>
         </Button>
-        <Button>
+        {/* <Button>
           <Link to="/magiwebsite" className="menu-item">
             <div className="flex flex-row space-x-6 items-center">
               <div className="sm:w-3/5 flex flex-col space-y-4">
@@ -197,7 +195,7 @@ export default function Home() {
               </div>
             </div>
           </Link>
-        </Button>
+        </Button> */}
         <Button>
           <Link to="/interac" className="menu-item">
             <div className="flex flex-row space-x-6 items-center">
