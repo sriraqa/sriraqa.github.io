@@ -16,8 +16,8 @@ import versionB from "../assets/navcare/navcare_versionB.png";
 export default function Navcare() {
   return (
     <div className="md:px-32 flex flex-col items-center">
-      <div className="flex flex-row md:space-x-12 items-center">
-        <div className="py-16 flex flex-col space-y-4">
+      <div className="py-16 w-full flex flex-col lg:flex-row gap-8 lg:gap-12 items-center justify-center">
+        <div className="flex flex-col space-y-4">
           <div className="flex flex-row sm:space-x-2 items-center">
             <h1 className="text-[44px] sm:text-[48px] font-semibold">
               Navcare

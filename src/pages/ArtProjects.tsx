@@ -7,8 +7,8 @@ import { FaInstagram } from "react-icons/fa";
 export default function ArtProjects() {
   return (
     <div className="md:px-32">
-      <div className="flex flex-row space-x-4 justify-between items-center">
-        <div className="py-16 flex flex-col space-y-4">
+      <div className="py-16 w-full flex flex-col lg:flex-row gap-8 lg:gap-12 items-center justify-center">
+        <div className="flex flex-col space-y-4">
           <div className="flex flex-row sm:space-x-2 items-center ">
             <h1 className="text-[44px] sm:text-[48px] font-medium">
               Art projects
