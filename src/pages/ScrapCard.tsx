@@ -45,9 +45,8 @@ import stickerStar from "../assets/scrapcard/stickers/sticker_star.png";
 const MAX_LINES = 4;
 const MAX_VERTICAL_TILT = 20;
 const MAX_HORIZONTAL_TILT = 15;
-// Pixels of drag per degree of tilt. Touch matches the app; mouse is more sensitive
-const TOUCH_DRAG_PER_DEGREE = 20;
-const MOUSE_DRAG_PER_DEGREE = 8;
+// Pixels of drag per degree of tilt. More sensitive than the app, which uses 20
+const DRAG_PER_DEGREE = 8;
 const DRAG_THRESHOLD = 4;
 
 // SwiftUI bases its perspective on the view's longest side (the 575pt height)
@@ -268,10 +267,8 @@ function ScrapCardView({
       wasDragged.current = true;
     }
     if (drag.current.fromText) clearTextSelection();
-    const dragPerDegree =
-      e.pointerType === "mouse" ? MOUSE_DRAG_PER_DEGREE : TOUCH_DRAG_PER_DEGREE;
-    const vertical = deltaY / dragPerDegree;
-    const horizontal = deltaX / dragPerDegree;
+    const vertical = deltaY / DRAG_PER_DEGREE;
+    const horizontal = deltaX / DRAG_PER_DEGREE;
     const transition = reduceMotion ? INSTANT : FOLLOW_SPRING;
     animate(rotateX, -clamp(vertical, MAX_VERTICAL_TILT), transition);
     animate(rotateY, -clamp(horizontal, MAX_HORIZONTAL_TILT), transition);
