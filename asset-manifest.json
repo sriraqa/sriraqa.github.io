@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.8f3145ab.css",
-    "main.js": "/static/js/main.5b94df30.js",
+    "main.css": "/static/css/main.64db54f2.css",
+    "main.js": "/static/js/main.4a92c897.js",
     "static/js/453.470c3363.chunk.js": "/static/js/453.470c3363.chunk.js",
     "static/media/horizontal_scroll.mp4": "/static/media/horizontal_scroll.9c969f1f49aa4eb9f673.mp4",
     "static/media/horizontal_transition.mp4": "/static/media/horizontal_transition.075d269169794fc610a9.mp4",
@@ -14,12 +14,14 @@
     "static/media/birbs.png": "/static/media/birbs.381fdb12385e9bf03634.png",
     "static/media/kewl2.png": "/static/media/kewl2.f97e57327cee0dd7ac28.png",
     "static/media/scratch and ink.jpg": "/static/media/scratch and ink.ad20ce49cd7429b2a0b3.jpg",
+    "static/media/scrapcard_example1.png": "/static/media/scrapcard_example1.2eb983e72b59f1c76bba.png",
     "static/media/about_photo.JPG": "/static/media/about_photo.f08cf87f46ed6e04f06b.JPG",
     "static/media/girl in fantasy world.JPG": "/static/media/girl in fantasy world.da9284f45b2ce164f32a.JPG",
     "static/media/coca cola.png": "/static/media/coca cola.c186d1835ad93cb4fad7.png",
     "static/media/navcare_news.png": "/static/media/navcare_news.3986592b0902a01b13a6.png",
     "static/media/pewds.png": "/static/media/pewds.617070ac13791108ec72.png",
     "static/media/jisung_painting.JPG": "/static/media/jisung_painting.f3170f44d69358fd4d29.JPG",
+    "static/media/scrapcard_example2.png": "/static/media/scrapcard_example2.f9881f306256f04e0704.png",
     "static/media/hand holding rose.png": "/static/media/hand holding rose.62bd8d4dc6ddf1b5dd11.png",
     "static/media/mob.JPG": "/static/media/mob.06dae718aa9c0b481b83.JPG",
     "static/media/firecrackers.png": "/static/media/firecrackers.0fb7bd106b1539b0ca34.png",
@@ -51,16 +53,18 @@
     "static/media/framerwebsites.png": "/static/media/framerwebsites.c3c9d794a8b63ae47d98.png",
     "static/media/navcare_mobile1.png": "/static/media/navcare_mobile1.3bad4ef3949f0ba2a7e3.png",
     "static/media/logo_swatch.png": "/static/media/logo_swatch.b1d1b840f540d4438f96.png",
+    "static/media/stamp.png": "/static/media/stamp.581ff9d64ff04967a17b.png",
     "static/media/illustration-background.png": "/static/media/illustration-background.b4955202aafc8dc61a07.png",
     "static/media/navcare_versionB.png": "/static/media/navcare_versionB.e0766301f5793679dd27.png",
     "static/media/navcare_versionA.png": "/static/media/navcare_versionA.7e2faa1e3a2308b7da84.png",
+    "static/media/character_pig.png": "/static/media/character_pig.07dd3eab204086a7f6e0.png",
     "index.html": "/index.html",
-    "main.8f3145ab.css.map": "/static/css/main.8f3145ab.css.map",
-    "main.5b94df30.js.map": "/static/js/main.5b94df30.js.map",
+    "main.64db54f2.css.map": "/static/css/main.64db54f2.css.map",
+    "main.4a92c897.js.map": "/static/js/main.4a92c897.js.map",
     "453.470c3363.chunk.js.map": "/static/js/453.470c3363.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.8f3145ab.css",
-    "static/js/main.5b94df30.js"
+    "static/css/main.64db54f2.css",
+    "static/js/main.4a92c897.js"
   ]
 }
