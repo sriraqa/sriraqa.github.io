@@ -80,7 +80,7 @@ export default function ReactAnimations() {
                 className="flex flex-row space-x-1 items-center"
               >
                 <FaGlobe />
-                <p>Hack the North 2025</p>
+                <p>HTN 2025</p>
               </a>
               <p>·</p>
               <a
@@ -90,7 +90,7 @@ export default function ReactAnimations() {
                 className="flex flex-row space-x-1 items-center"
               >
                 <FaGithub />
-                <p>Hack the North repo</p>
+                <p>HTN repo</p>
               </a>
               <p>·</p>
               <a

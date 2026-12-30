@@ -18,6 +18,6 @@ test("scrolls to the top when navigating to another page", async () => {
 
   userEvent.click(screen.getByRole("link", { name: "About" }));
 
-  await waitFor(() => expect(window.location.hash).toBe("#/about"));
+  await waitFor(() => expect(window.location.pathname).toBe("/about"));
   await waitFor(() => expect(scrollTo).toHaveBeenCalledWith(0, 0));
 });

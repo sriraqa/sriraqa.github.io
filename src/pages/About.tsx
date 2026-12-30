@@ -70,7 +70,7 @@ export default function About() {
           <p>
             In my free time, I love to work on{" "}
             <a
-              href="https://sriraqa.github.io/#/art"
+              href="/art"
               target="_blank"
               rel="noreferrer"
             >

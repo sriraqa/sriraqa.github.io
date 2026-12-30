@@ -7,7 +7,7 @@ import "../css/Footer.css";
 export default function Footer() {
   return (
     <footer className="footer">
-      <p style={{ width: "124px" }}>2026 Sarah Qiao</p>
+      <p>© 2026 Sarah Qiao. All rights reserved.</p>
       <div
         style={{
           width: "124px",
