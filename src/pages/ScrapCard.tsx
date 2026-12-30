@@ -16,6 +16,7 @@ import {
 } from "framer-motion";
 import { FaBan, FaDownload, FaPlus, FaXmark } from "react-icons/fa6";
 
+import Section from "../components/Section";
 import {
   CHARACTER_SIZE,
   downloadScrapCard,
@@ -29,6 +30,8 @@ import characterElephant from "../assets/scrapcard/characters/character_elephant
 import characterFrog from "../assets/scrapcard/characters/character_frog.png";
 import characterPig from "../assets/scrapcard/characters/character_pig.png";
 import stamp from "../assets/scrapcard/characters/stamp.png";
+import exampleVietnam from "../assets/scrapcard/examples/scrapcard_example1.png";
+import exampleHawkerCenter from "../assets/scrapcard/examples/scrapcard_example2.png";
 import stickerBox from "../assets/scrapcard/stickers/Box.png";
 import stickerBang from "../assets/scrapcard/stickers/sticker_bang.png";
 import stickerClover from "../assets/scrapcard/stickers/sticker_clover.png";
@@ -749,6 +752,17 @@ const CardActions = ({
   </div>
 );
 
+const EXAMPLES = [
+  {
+    image: exampleVietnam,
+    alt: "Scrap card about a hike in Vietnam, with a photo of someone posing among giant mushroom statues, star and flower stickers, and a frog stamp",
+  },
+  {
+    image: exampleHawkerCenter,
+    alt: "Scrap card about trying satay and desserts at a hawker center, with a photo of someone posing beside a cat statue, heart stickers, and a cat stamp",
+  },
+];
+
 export default function ScrapCard() {
   const [text, setText] = useState("");
   const [date] = useState(() => new Date());
@@ -825,6 +839,28 @@ export default function ScrapCard() {
           character={character}
           onCharacterChange={setCharacter}
         />
+      </div>
+      <div className="pt-20 w-full max-w-[800px]">
+        <Section title="Example Scrap Cards">
+          <div className="flex flex-col space-y-6">
+            <p className="text-[16px]">
+              See some of my own from my time on exchange in Winter 2026 for
+              inspiration!
+            </p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 justify-items-center">
+            {EXAMPLES.map(({ image, alt }) => (
+              <img
+                key={image}
+                src={image}
+                alt={alt}
+                width={CARD_WIDTH}
+                height={CARD_HEIGHT}
+                className="w-full max-w-[363px] h-auto rounded-[3px] shadow-[-2px_4px_6px_rgba(0,0,0,0.1)]"
+              />
+            ))}
+          </div>
+        </Section>
       </div>
     </div>
   );
