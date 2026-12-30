@@ -3,7 +3,7 @@ import Layout from "./pages/Layout";
 import Home from "./pages/Home";
 import About from "./pages/About";
 import Navcare from "./pages/Navcare";
-import MagiWebsite from "./pages/MagiWebsite";
+import ReactAnimations from "./pages/ReactAnimations";
 import Interac from "./pages/Interac";
 import ArtProjects from "./pages/ArtProjects";
 import NoPage from "./pages/NoPage";
@@ -17,7 +17,7 @@ const router = createHashRouter([
       { path: "about", element: <About /> },
       { path: "navcare", element: <Navcare /> },
       // { path: 'Newsbear', element: <Newsbear /> },
-      { path: "magiwebsite", element: <MagiWebsite /> },
+      { path: "react-animations", element: <ReactAnimations /> },
       { path: "interac", element: <Interac /> },
       { path: "art", element: <ArtProjects /> },
       { path: "*", element: <NoPage /> },
